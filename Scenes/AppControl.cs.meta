@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6a0cc37b5be95b64b99c5af9c48481cc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - DicePrefab: {fileID: 6254907436613602616, guid: a5748f095c084c74689f6506de269b7a, type: 3}
+  - DiceHolder: {instanceID: 0}
+  - playSheet: {instanceID: 0}
+  - brokenText: {instanceID: 0}
+  - brokenButton: {instanceID: 0}
+  - cancelBreakingButton: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

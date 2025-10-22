@@ -1,0 +1,366 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2456527094595656697
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8057281052408207255}
+  - component: {fileID: 1223348153503471004}
+  m_Layer: 0
+  m_Name: Autostede Options
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8057281052408207255
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2456527094595656697}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 780.5, y: 439, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1223348153503471004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2456527094595656697}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d15e2c8b13836a748b0227132b56b715, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  autos: []
+  socials:
+  - dynamic: Domesticated
+    prompt: These autos have something usable or helpful as a part of their mechanisms,
+      and as such have been brought into civilised areas more than other autos. What
+      is it? How long have people been using it?
+  - dynamic: Migratory
+    prompt: Something about this auto makes it leave this region regularly. Does
+      it come here at the end of its journey or begin its migration here?
+  - dynamic: Courtship Displays
+    prompt: This auto makes grand or colourful displays as a part of finding a mate.
+      Which sex does the display? What does the other sex use to determine its efficacy?
+  - dynamic: Dwellings or Nests
+    prompt: This auto builds a home for itself in order to reproduce. Does it abandon
+      it afterwards? What is it built out of?
+  - dynamic: Offspring
+    prompt: "Something about this auto\u2019s offspring is special or especially
+      dangerous. What is it? Create a second auto to represent its child, or the
+      adult."
+  - dynamic: Sexual Dimorphism
+    prompt: "This auto\u2019s sexes are physically different in some fundamental
+      way. What is it? Create one or more autos to represent its different forms."
+  - dynamic: Seasonal
+    prompt: Something about this auto changes with the seasons? Which season affects
+      it? What changes?
+  - dynamic: Parasite/Host
+    prompt: This auto is a parasite that lives in a symbiotic relationship with another
+      auto (or it is the host) What is the nature of the relationship? Create a second
+      auto to represent the parasite or host.
+  - dynamic: Life Cycle
+    prompt: As this auto grows its physical form changes dramatically. What is it
+      like as an infant? In old age? Create one or two extra autos to represent the
+      phases of its life.
+  - dynamic: Warren or Hive
+    prompt: This auto lives in a complex social structure inside its natural habitat,
+      either with a hive mind or some other overarching physical or psychological
+      bond. What is the nature of that bond? Does being away from it affect the auto?
+  - dynamic: Endangered
+    prompt: Something in the local area is threatening the continued existence of
+      this auto. What is it? Do the local people know about it, and are they doing
+      anything to stop it?
+  - dynamic: Apex
+    prompt: This is the largest, or at least most impactful part of the local food
+      chain. What impact does this auto have on the others in the area? How much
+      does it depend on the current circumstance to maintain this impact?
+  - dynamic: Folkloric
+    prompt: Stories are told about this auto among the local population, for good
+      or ill. What are the stories? How much do the locals believe them?
+  collectives:
+  - name: Pack Hunter
+    prompt: This auto gets its energy largely by extracting it from other autos,
+      and it does so with others of its kind. What is their hunting strategy?
+  - name: Solitary Hunter
+    prompt: While this auto might live in a complex social situation, something about
+      it makes hunting alone more effective than hunting together. What makes solitude
+      so much better?
+  - name: Defensive Generator
+    prompt: This auto gets its energy from nature in some way, though it has some
+      way to fend off attacking autostedes. What does it consume in order to generate
+      power?
+  - name: Herding Generator
+    prompt: This auto gathers in large groups in order to better defend itself from
+      hunters, even if it has what would be considered dangerous weapons. Why is
+      it better in a group?
+  frames:
+  - name: Flight
+    defaultAnimal: Eagle
+    description: 'A hollow, honeycomb-like structure inside the components and hull
+      of this auto maintins strength while making it light enough to lift off the
+      ground. '
+    ability: 'Unless your enemy has a ranged weapon, 2 counts as a success at a cost '
+  - name: Bushwhack
+    defaultAnimal: Velociraptor
+    description: 'The quick movements this auto is capable of allow it to move in
+      and out of situations quickly to reduce the amount of damage it takes. '
+    ability: 'After each action, you may discard one die '
+  - name: Pack Tactics
+    defaultAnimal: Wolf
+    description: 'Enhanced and highly tuned sensors and communication arrays allow
+      this auto to co-ordinate with extreme efficacy. '
+    ability: 'You roll 1 extra dice for each ally '
+  - name: Pounce
+    defaultAnimal: Leopard
+    description: 'Whether through passive camouflage or enhanced ability, this auto
+      is able to choose how and when it engages with an enemy, to devastating effect. '
+    ability: 'Deal double damage on the first round of combat '
+  - name: Stability
+    defaultAnimal: Tortoise
+    description: 'Due to its bulky nature or particular quirks in its structure,
+      this auto always remains balanced and solid. '
+    ability: 'You can not be knocked over or moved by enemies '
+  - name: Trample
+    defaultAnimal: Bison
+    description: 'Nothing is safe when this auto is on the rampage. Even when calm,
+      its dangerous nature causes collatoral damage everywhere it goes. '
+    ability: 'Whenever you take an action there is collatoral damage '
+  - name: Recycle
+    defaultAnimal: Spider
+    description: 'Complex robotics among the inner workings of this auto allow it
+      to repurpose the mechanics and matter of its victims to reinforce its own body,
+      sometimes with horrifying results '
+    ability: 'Repair one segment when you defeat an enemy '
+  - name: Feral
+    defaultAnimal: Rodent
+    description: 'Some sort of glitch or bug in its operating matrix causes this
+      auto to be hyper-aggressive at all times '
+    ability: 'Every round, make an extra attack with a module of your choice '
+  - name: Reactive Core
+    defaultAnimal: Stegosaurus
+    description: 'The energy system of this auto is tuned to make more efficient
+      use of potential and kinetic energy, meaning it can recharge itself through
+      regular use '
+    ability: 'You may use any dice to generate 2 charge. Using a 1-2 breaks the segment. '
+  - name: Camouflage
+    defaultAnimal: Crocodile
+    description: 'A complex system of mirrors or holograms allows this auto to change
+      its colour to blend in with its surroundings, making it essentially invisible
+      at will '
+    ability: '(Active) Reroll all of your remaining dice '
+  - name: Ball
+    defaultAnimal: Armadillo
+    description: 'Parculiar and specific articulation allows this auto to fold up
+      into a gyroscopic ball, making travel fast and safe '
+    ability: '(Active) Reroll one die with a 1-2 result '
+  - name: Alpha
+    defaultAnimal: Lion
+    description: 'A quirk of this auto''s energy signal makes it more effective at
+      working with other autos, who in turn are more likely to happily work alongside
+      it '
+    ability: 'When you help an ally, they may reroll one die '
+  - name: Joey
+    defaultAnimal: Kangaroo
+    description: 'This auto has another, smaller auto that rides alongside or inside
+      it, fully integrated into its psychic network. It can be used to effectively
+      be in two places at once '
+    ability: 'You can use dice from any region to help yourself or allies '
+  modules:
+  - name: Hooves
+    baseDmg: 2
+    specDmg: Multi
+    abilityDesc: 'Charge over the enemy '
+    abilityMech: Deal 1 damage to up to 5 enemies
+  - name: Horns
+    baseDmg: 2
+    specDmg: Multi
+    abilityDesc: Ram into an enemy, sending it flying
+    abilityMech: Deal 1 damage to an enemy and increase one die on another player's
+      spread by one
+  - name: Claws
+    baseDmg: 3
+    specDmg: 
+    abilityDesc: Tear into an enemy with no regard for your safety
+    abilityMech: Deal 3 damage to an enemy, pay for this in damage rather than charge
+  - name: Jaws
+    baseDmg: 3
+    specDmg: 
+    abilityDesc: Rip a piece off a close enemy
+    abilityMech: Deal 1 damage and gain one scrap
+  - name: Spikes
+    baseDmg: 3
+    specDmg: 
+    abilityDesc: You're covered in dangerous spikes
+    abilityMech: (Passive) Whenever you're attacked, the enemy takes one damage.
+  - name: Graspers
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Throw something smaller than you
+    abilityMech: Deal 2 damage to it and anything it lands on
+  - name: Tail
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Stabilise your centre of gravity
+    abilityMech: Reroll all dice currently on your play sheet
+  - name: Web
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: String up an enemy, holding them still
+    abilityMech: The next attack against the target is a full success
+  - name: Quills
+    baseDmg: 2
+    specDmg: Ranged
+    abilityDesc: Knock over an enemy and pin them to the ground
+    abilityMech: The next consequence a player would face is negated
+  - name: Armour Plating
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Hits struggle to puncture your thick hull.
+    abilityMech: When you roll, you may remove one failure (1-2)
+  - name: Parasite
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Infect an enemy, causing it to malfunction
+    abilityMech: Turn a failure (1-2) on anyone's spread into a success (6)
+  - name: Spitter
+    baseDmg: 1
+    specDmg: Ranged
+    abilityDesc: Spray an enemy with corrosive acid
+    abilityMech: 'One enemy gains "weakened": Whenever they take damage, they take
+      1 extra damage'
+  - name: Stinger
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Inject an enemy with a nanite virus, sending their internal system
+      haywire
+    abilityMech: Choose a success (6) and failure (1-2) on your sheet and switch
+      their locations
+  - name: Cannon
+    baseDmg: 3
+    specDmg: Special
+    abilityDesc: Does devastating damage with explosive rounds
+    abilityMech: (Passive) Spread damage from this module evenly amongst 3 targets.
+      If there aren't enough enemies, hit other players
+  - name: Flamethrower
+    baseDmg: 2
+    specDmg: Multi
+    abilityDesc: Light an enemy on fire
+    abilityMech: 'One enemy gains "burning": It takes 1 damage every time it does
+      something'
+  - name: Laser
+    baseDmg: 1
+    specDmg: Ranged, Multi
+    abilityDesc: Sweep the laser across the landscape
+    abilityMech: Deal 1 damage to every combatant (including players)
+  - name: Blade
+    baseDmg: 3
+    specDmg: 
+    abilityDesc: Finish them off
+    abilityMech: After your next attack, if the target now has less than 10 HP, destroy
+      them
+  - name: Lance
+    baseDmg: 3
+    specDmg: 
+    abilityDesc: Pierce through an enemy's armour
+    abilityMech: Your next attack deals critical damage
+  - name: Bombs
+    baseDmg: 1
+    specDmg: Ranged
+    abilityDesc: Drop a bomb defensively, blasting yourself away from danger
+    abilityMech: Deal 5 damage to an enemy and break one of your segments
+  - name: Boosters
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Move with blinding speed
+    abilityMech: Reroll any number of your dice
+  - name: Drones
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Swarm an enemy, taking it apart piece by piece
+    abilityMech: 'One enemy gains "infested": When it is destroyed, one of its loot
+      dice is automatically a module (6)'
+  - name: Lightning Coils
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Overcharge the coils, sending out an electromagnetic pulse
+    abilityMech: Turn one of your dice into a 6
+  - name: Blaster
+    baseDmg: 2
+    specDmg: Ranged
+    abilityDesc: Lay down suppressing fire to improve your situation
+    abilityMech: Move one of your dice to any other segment and increase its number
+      by one
+  - name: Generator
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Electrify your weapons
+    abilityMech: This round, your attacks do +1 damage and arc to the nearest enemy,
+      dealing 1 damage to them
+  - name: Hydro Pump
+    baseDmg: 2
+    specDmg: 
+    abilityDesc: Distract or Interrupt an enemy to set up an ally
+    abilityMech: Another player can change one of their dice to a success (6)
+  - name: 
+    baseDmg: 0
+    specDmg: 
+    abilityDesc: 
+    abilityMech: 
+  styles:
+  - name: Bulky
+    prompt: +2 Power, -1 Handling. Thick plates in solid arrangements combining into
+      basic geometric shapes. Stoic and stubborn, they are unwilling to change and
+      powerful enough to insist on it.
+  - name: Scrap
+    prompt: "+2 Power, -1 Precision. Rusted chunks of scavenged and mismatched pieces
+      held together with old bolts, hopes and dreams. They act with no regard for
+      their own safety and are happy to change a plan with a moment\u2019s notice."
+  - name: Sleek
+    prompt: "+2 Handling, -1 Power. Smooth curves and aerodynamic shapes dominate
+      the physical appearance, with the worst scratches buffed out or filled in.
+      Capable of incredible speeds, doesn\u2019t need to hit hard if it can hit a
+      thousand times."
+  - name: Primal
+    prompt: +2 Handling, -1 Precision. Straddling the line between mechanical and
+      organic, often with patches of fur or raw tendons instead of hydraulics. Aggressive
+      to a fault, but will do anything it takes to get the job done.
+  - name: Energy
+    prompt: +2 Precision, -1 Handling. Arcs of electric power dance from strategically
+      exposed wires and hardlight weapons cut with the heat of an overcharged reactor.
+      Aware they have less protection so they plan out the most efficient way to
+      get things done.
+  - name: Refined
+    prompt: "+2 Precision, -1 Power. Curlicues and decals on every available surface,
+      the whole thing is a piece of art. You\u2019re never quite sure if they are
+      so good at what they do just to get the attention they think they deserve. "
+  moduleDropdown: {fileID: 0}
+  moduleName: {fileID: 0}
+  moduleDmg: {fileID: 0}
+  moduleDesc: {fileID: 0}
+  moduleAbility: {fileID: 0}
+  frameDropdown: {fileID: 0}
+  frameName: {fileID: 0}
+  frameAnimal: {fileID: 0}
+  framePrompt: {fileID: 0}
+  frameAbility: {fileID: 0}
+  socialDropdown: {fileID: 0}
+  socialName: {fileID: 0}
+  socialDesc: {fileID: 0}
+  collectiveDropdown: {fileID: 0}
+  collectiveName: {fileID: 0}
+  collectiveDesc: {fileID: 0}
